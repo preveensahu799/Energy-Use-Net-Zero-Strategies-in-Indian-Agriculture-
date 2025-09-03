@@ -1,0 +1,2 @@
+# Energy-Use-Net-Zero-Strategies-in-Indian-Agriculture-
+Analysed energy demand &amp; GHG emissions in Indian agriculture using historical data and policy frameworks. – Evaluated major emission sources (enteric fermentation, rice cultivation, soils, residue burning) and their impact. – Assessed government schemes (PM-KUSUM, AgDSM, PMKSY) for energy efficiency, solarisation, and irrigation improvements.
